@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="Let's build something meaningful">
+  <title>Let's build something meaningful</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .wave { animation: drift 14s linear infinite; }
+    .w2 { animation-duration: 20s; animation-direction: reverse; }
+    @keyframes drift { to { transform: translateX(-600px) } }
+    .rise { opacity: 0; animation: rise 1s .2s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rise { opacity: 1 !important; } }
+  </style>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#fff" stop-opacity="1"/>
+      <stop offset=".8" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m"><rect width="1200" height="180" fill="url(#fade)"/></mask>
+  </defs>
+
+  <g mask="url(#m)" fill="none" stroke-width="2">
+    <path class="wave" stroke="url(#brand)" stroke-opacity=".55"
+      d="M0 130 C150 100 150 160 300 130 S450 100 600 130 S750 160 900 130 S1050 100 1200 130 S1350 160 1500 130 S1650 100 1800 130"/>
+    <path class="wave w2" stroke="#8b5cf6" stroke-opacity=".3"
+      d="M0 140 C150 165 150 115 300 140 S450 165 600 140 S750 115 900 140 S1050 165 1200 140 S1350 115 1500 140 S1650 165 1800 140"/>
+  </g>
+
+  <g class="rise sans" text-anchor="middle">
+    <text x="600" y="62" font-size="30" font-weight="700" fill="url(#brand)">Let's build something meaningful.</text>
+    <text x="600" y="94" font-size="15" fill="#94a3b8">Open to collaboration, AI product work, consulting and freelance projects.</text>
+  </g>
+</svg>
